@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>Berlmont History</title>
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        
+                      <!-- Use compat build so we can use firebase.database() style -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                <a class="navbar-brand" href="#page-top"><img src="assets/img/navbar-logo.svg" alt="..." /></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#services">Amenities</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">History</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team">People</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Masthead-->
+        <header class="masthead">
+            <div class="container">
+                <div class="masthead-subheading">Fictional State</div>
+                <div class="masthead-heading text-uppercase">Berlmont</div>
+                <a class="btn btn-primary btn-xl text-uppercase" href="#services">Learn More</a>
+            </div>
+        </header>
+        <!-- Services-->
+        <section class="page-section" id="services">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Amenities</h2>
+                    <h3 class="section-subheading text-muted">Amenities In The State Of Berlmont!</h3>
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-shopping-cart fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Public Transport</h4>
+                        <p class="text-muted">Be Able To Use Comfortable Public Transport With Zero Worries & Zero Delays. Grab Groceries At Lightning Fast Speeds.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-laptop fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Reliable News Services</h4>
+                        <p class="text-muted">Stay Up To Date With Daily News Reports From MSNBC, PBS & FOX.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <span class="fa-stack fa-4x">
+                            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+                            <i class="fas fa-lock fa-stack-1x fa-inverse"></i>
+                        </span>
+                        <h4 class="my-3">Public Services</h4>
+                        <p class="text-muted">Stay Safe With The Help Of MSPD And Other Emergency Services</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Portfolio Grid-->
+        <section class="page-section bg-light" id="portfolio">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Districts</h2>
+                    <h3 class="section-subheading text-muted">Everything Each District Has To Offer.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-sm-6 mb-4">
+                        <!-- Portfolio item 1-->
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal1">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/Untitled1280_20260206170134.png" alt="..." />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">District 1</div>
+                                <div class="portfolio-caption-subheading text-muted">Downtown</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4">
+                        <!-- Portfolio item 2-->
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal2">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/image321.png" alt="..." />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">District 2</div>
+                                <div class="portfolio-caption-subheading text-muted">Suburbs</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4">
+                        <!-- Portfolio item 3-->
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal3">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/Your_paragraph_text_3.png" alt="..." />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">District 3</div>
+                                <div class="portfolio-caption-subheading text-muted">Freight Station</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+                        <!-- Portfolio item 4-->
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal4">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/Untitled1275_20260206084908.png" alt="..." />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">District 4</div>
+                                <div class="portfolio-caption-subheading text-muted">Warehouse</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6 mb-4 mb-sm-0">
+                        <!-- Portfolio item 5-->
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal5">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/Screenshot_2026-02-06_004942.png" alt="..." />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">District 5</div>
+                                <div class="portfolio-caption-subheading text-muted">Factory</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-sm-6">
+                        <!-- Portfolio item 6-->
+                        <div class="portfolio-item">
+                            <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModal6">
+                                <div class="portfolio-hover">
+                                    <div class="portfolio-hover-content"><i class="fas fa-plus fa-3x"></i></div>
+                                </div>
+                                <img class="img-fluid" src="assets/img/IMG_3774.png" alt="..." />
+                            </a>
+                            <div class="portfolio-caption">
+                                <div class="portfolio-caption-heading">District 6</div>
+                                <div class="portfolio-caption-subheading text-muted">Apartment</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About-->
+        <section class="page-section" id="about">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">History</h2>
+                    <h3 class="section-subheading text-muted">History Of Berlmont And Maysville.</h3>
+                </div>
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/1.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>February 1st</h4>
+                                <h4 class="subheading">The Slow But Steady Beginning</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">Server Started To Slowly Gain Traction From Maplests's Building Videos</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/2.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>February 2nd - 3rd</h4>
+                                <h4 class="subheading">Government</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">People Started To Want A Government And/Or Leader</p></div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/3.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>February 5th</h4>
+                                <h4 class="subheading">Election Preparations</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">People Applying For District Representative And Governor Representatives Were Preparing For Election Day.</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image"><img class="rounded-circle img-fluid" src="assets/img/about/4.jpg" alt="..." /></div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>February 7th</h4>
+                                <h4 class="subheading">ELECTIONS!</h4>
+                            </div>
+                            <div class="timeline-body"><p class="text-muted">Elections Started And People Were Voting But Due To Low Party Memebers The Governor Representatives Were Postponed To February 21st, Though District Representative Elections Are Happening</p></div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <h4>
+                                History
+                                <br />
+                                Add-ons
+                                <br />
+                                Soon!
+                            </h4>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- Team-->
+        <section class="page-section bg-light" id="team">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Website Reason?</h2>
+                    <h3 class="section-subheading text-muted">Website For Berlmont Citizens.</h3>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="assets/img/Untitled1280_20260206170134.png" alt="..." />
+                            <h4>K3tty</h4>
+                            <p class="text-muted">Lead Website Builder</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="assets/img/Screenshot 2026-02-23 183228.png" alt="..." />
+                            <h4>Maplests</h4>
+                            <p class="text-muted">Youtuber / Builder</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="team-member">
+                            <img class="mx-auto rounded-circle" src="assets/img/my_voice_is_your_voice.png" alt="..." />
+                            <h4>Pleb</h4>
+                            <p class="text-muted">Governor Nominee</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto text-center"><p class="large text-muted">Built This Website To Give People A Clear Understanding Of Berlmont.</p></div>
+                </div>
+            </div>
+        </section>
+        <!-- Clients-->
+        <div class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="assets/img/logos/microsoft.svg" alt="..." aria-label="Microsoft Logo" /></a>
+                    </div>
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="assets/img/logos/google.svg" alt="..." aria-label="Google Logo" /></a>
+                    </div>
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="assets/img/logos/facebook.svg" alt="..." aria-label="Facebook Logo" /></a>
+                    </div>
+                    <div class="col-md-3 col-sm-6 my-3">
+                        <a href="#!"><img class="img-fluid img-brand d-block mx-auto" src="assets/img/logos/ibm.svg" alt="..." aria-label="IBM Logo" /></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact-->
+        <section class="page-section" id="contact">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="section-heading text-uppercase">Contact K3tty</h2>
+                    <h3 class="section-subheading text-muted">Contact Me If You Have Any Complaints.</h3>
+                </div>
+                <!-- * * * * * * * * * * * * * * *-->
+                <!-- * * SB Forms Contact Form * *-->
+                <!-- * * * * * * * * * * * * * * *-->
+                <!-- This form is pre-integrated with SB Forms.-->
+                <!-- To make this form functional, sign up at-->
+                <!-- https://startbootstrap.com/solution/contact-forms-->
+                <!-- to get an API token!-->
+                <form id="contactForm" data-sb-form-api-token="API_TOKEN">
+                    <div class="row align-items-stretch mb-5">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <!-- Name input-->
+                                <input class="form-control" id="name" type="text" placeholder="Your Name *" data-sb-validations="required" />
+                            </div>
+                            <div class="form-group">
+                                <!-- Email address input-->
+                                <input class="form-control" id="email" type="email" placeholder="Your Email *" data-sb-validations="required,email" />
+                            </div>
+                            <div class="form-group mb-md-0">
+                                <!-- Phone number input-->
+                                <input class="form-control" id="phone" type="tel" placeholder="Your Phone *" data-sb-validations="required" />
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group form-group-textarea mb-md-0">
+                                <!-- Message input-->
+                                <textarea class="form-control" id="message" placeholder="Your Message *" data-sb-validations="required"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Submit Button-->
+                    <div class="text-center"><button class="btn btn-primary btn-xl text-uppercase disabled" id="submitButton" type="submit">Send Message</button></div>
+
+
+ 
+                </form>
+                 <script>
+    // ========== PASTE YOUR FIREBASE CONFIG HERE ==========
+  const firebaseConfig = {
+  apiKey: "AIzaSyDUv3j2p5beVUi9I8n6uDTnfsLdWTI9jEw",
+  authDomain: "website-firebase-20b6d.firebaseapp.com",
+  databaseURL: "https://website-firebase-20b6d-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "website-firebase-20b6d",
+  storageBucket: "website-firebase-20b6d.firebasestorage.app",
+  messagingSenderId: "844251590257",
+  appId: "1:844251590257:web:ae4af3db6d53f46d5435d0"
+};
+
+
+
+    // ====================================================
+
+    // Initialize
+    try {
+      firebase.initializeApp(firebaseConfig);
+      var db = firebase.database();
+      document.getElementById('status').textContent = "Firebase initialized.";
+    } catch (e) {
+      document.getElementById('status').innerHTML = "<span class='err'>Init error: " + e.message + "</span>";
+      console.error(e);
+    }
+
+    // Save button
+    document.getElementById('submitButton').addEventListener('click', function () {
+      const name = document.getElementById('name').value.trim();
+	const email = document.getElementById('email').value.trim();
+	 const phone = document.getElementById('phone').value.trim();
+	  const message = document.getElementById('message').value.trim();
+      if (!name && !email && !phone && !message) return alert("Please fill in all the information.");
+
+      const id = Date.now().toString();
+      const ref = db.ref('feedback/' + id);
+      ref.set({ username: name, mail: email, number: phone, text: message})
+        .then(() => {
+          console.log('Write succeeded');
+          document.getElementById('status').textContent = 'Saved "' + name + '" to Firebase.';
+          document.getElementById('username').value = '';
+        })
+        .catch(err => {
+          console.error('Write failed', err);
+          document.getElementById('status').innerHTML = "<span class='err'>Write error: " + err.message + "</span>";
+        });
+    });
+
+    // Read / listen for changes
+    db.ref('feedback').on('value', function(snapshot) {
+      const data = snapshot.val();
+      let out = '';
+      for (let k in data) {
+      }
+      messages.innerHTML = out;
+    }, function(error) {
+      console.error('Read failed', error);
+      document.getElementById('status').innerHTML = "<span class='err'>Read error: " + error.message + "</span>";
+    });
+  </script>
+
+            </div>
+        </section>
+        <!-- Footer-->
+        <footer class="footer py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-lg-start">Copyright &copy; Berlmont History 2026</div>
+                    <div class="col-lg-4 my-3 my-lg-0">
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-dark btn-social mx-2" href="#!" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="link-dark text-decoration-none me-3" href="#!">Privacy Policy</a>
+                        <a class="link-dark text-decoration-none" href="#!">Terms of Use</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Portfolio Modals-->
+        <!-- Portfolio item 1 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">District 1</h2>
+                                    <p class="item-intro text-muted">Current Winning Party : Constitutional</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/Untitled1280_20260206170134.png" alt="..." />
+                                    <p>Our Promises : We at the Constitutional Party Of Berlmont will make the state a better place. Cheap Healthcare? Public Safety? Reliable Public Transport? We will try to accomplish each need of District 1 residents.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>District Representative Nominee:</strong>
+                                            K3tty
+                                        </li>
+                                        <li>
+                                            <strong>Party Type:</strong>
+                                            Liberal
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 2 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/Photoroom_20260205_150701.png" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">District 2</h2>
+                                    <p class="item-intro text-muted">Current Winning Party : Democratic</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/image321.png" alt="..." />
+                                    <p>I don't know much about NXI | United Nations, so I can't really explain anything here</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>District Representative Nominee:</strong>
+                                            NXI | United Nations
+                                        </li>
+                                        <li>
+                                            <strong>Party Type:</strong>
+                                            Democratic
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 3 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">District 3</h2>
+                                    <p class="item-intro text-muted">Current Winning Party : Innovative</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/Your_paragraph_text_3.png" alt="..." />
+                                    <p>District 3 is more complicated, it has 2 Representatives. One being Pirozh, and another being Shino. They're going to make the state way further ahead than any other American state.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>District Representative Nominee:</strong>
+                                            Pirozh & Shino
+                                        </li>
+                                        <li>
+                                            <strong>Party Type:</strong>
+                                            Innovative
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 4 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">District 4</h2>
+                                    <p class="item-intro text-muted">Current Winning Party : Constitutional</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/Untitled1275_20260206084908.png" alt="..." />
+                                    <p>Was a District 2 Representative but lost the elections and got sent to District 4, now he is striving to improve District 4 and make it thrive.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>District Representative Nominne:</strong>
+                                            Renderaki
+                                        </li>
+                                        <li>
+                                            <strong>Party Type:</strong>
+                                             Constitutional
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 5 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">District 5</h2>
+                                    <p class="item-intro text-muted">Current Winning Party : Democratic</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/Screenshot_2026-02-06_004942.png" alt="..." />
+                                    <p>Promises to improve not just District 5, but also improve the entire state of Berlmont. Vote Mr Cuban for the Democratic Party Of Berlmont to make it a better place!</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>District Representative Nominee:</strong>
+                                            Mr Cuban
+                                        </li>
+                                        <li>
+                                            <strong>Party Type:</strong>
+                                            Democratic
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Portfolio item 6 modal popup-->
+        <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="close-modal" data-bs-dismiss="modal"><img src="assets/img/close-icon.svg" alt="Close modal" /></div>
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="modal-body">
+                                    <!-- Project details-->
+                                    <h2 class="text-uppercase">District 6</h2>
+                                    <p class="item-intro text-muted">Current Winning Party : Democratic</p>
+                                    <img class="img-fluid d-block mx-auto" src="assets/img/IMG_3774.png" alt="..." />
+                                    <p>A very responsible District Representative, is helping solve problems from all different Districts to keep the state safe.</p>
+                                    <ul class="list-inline">
+                                        <li>
+                                            <strong>District Representative Nominee:</strong>
+                                            YWP
+                                        </li>
+                                        <li>
+                                            <strong>Party Type:</strong>
+                                            Democratic
+                                        </li>
+                                    </ul>
+                                    <button class="btn btn-primary btn-xl text-uppercase" data-bs-dismiss="modal" type="button">
+                                        <i class="fas fa-xmark me-1"></i>
+                                        Close Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+    </body>
+</html>
